@@ -1,5 +1,7 @@
 # Space Invaders PyGame
 
+https://github.com/user-attachments/assets/e78da3cb-4a12-42d8-88a7-5e7784967f15
+
 A 2D space arcade game built with [Pygame](https://www.pygame.org/). The game combines meteorite avoidance, automatic player weapons, enemy ships, power-ups, lives, sound effects, and a persistent high-score table.
 
 ## Game overview
