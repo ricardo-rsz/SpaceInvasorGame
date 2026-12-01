@@ -1,6 +1,6 @@
 import pygame
-from config import *
-from assets import load_image
+from core.config import *
+from resources.assets import load_image
 
 class Laser(pygame.sprite.Sprite):
     def __init__(self, x, y, image_name=LASER_IMAGE, speed=-10):

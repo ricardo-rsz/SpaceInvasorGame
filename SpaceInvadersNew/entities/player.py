@@ -1,7 +1,7 @@
 
 import pygame
-from config import *
-from assets import load_image
+from core.config import *
+from resources.assets import load_image
 
 
 

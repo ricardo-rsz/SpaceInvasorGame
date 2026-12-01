@@ -6,4 +6,4 @@ venv/
 .idea/
 .claude/
 # Local saved scores
-scores.txt
+/data/scores.txt

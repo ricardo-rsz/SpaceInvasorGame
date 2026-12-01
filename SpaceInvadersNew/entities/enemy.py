@@ -2,9 +2,9 @@ import random
 
 import pygame
 
-from config import *
-from laser import Laser
-from assets import load_image
+from core.config import *
+from entities.laser import Laser
+from resources.assets import load_image
 
 
 class Enemy(pygame.sprite.Sprite):

@@ -1,7 +1,6 @@
-import pygame
-from config import *
-from assets import load_image
-    
+from core.config import HEIGHT
+
+
 def draw_background(screen, background, y1, y2, speed):
     y1 += speed
     y2 += speed

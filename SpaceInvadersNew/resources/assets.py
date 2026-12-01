@@ -5,8 +5,8 @@ import pygame
 _image_cache = {} # Cache for loaded images to avoid reloading them multiple times
 _sound_cache = {} # Cache for loaded sounds to avoid reloading them multiple times
 
-# The assets folder is always next to this file, no matter where the game is launched from
-ASSETS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets")
+# The game assets are resolved relative to this module, regardless of the launch directory.
+ASSETS_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "game_assets")
 
 def find_asset(filename):
     """Return the full path to an asset file searching every subfolder of the assets folder"""

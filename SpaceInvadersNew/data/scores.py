@@ -1,6 +1,6 @@
 import os
 
-from config import *
+from core.config import *
 
 # scores.txt lives next to this file, no matter where the game is launched from
 SCORES_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), SCORES_FILE)

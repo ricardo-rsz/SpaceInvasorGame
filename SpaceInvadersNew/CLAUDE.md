@@ -9,11 +9,18 @@
 
 Juego en Python con Pygame. Punto de entrada: `main.py`.
 
-- `config.py`: constantes del juego (tamaño de ventana, FPS, colores, velocidades).
-- `player.py`: clase `Player` (movimiento con flechas o WASD y dibujado).
-- `obstacle.py`: clase `Obstacle` (aparición aleatoria, caída y dibujado).
-- `powerup.py`: clase `PowerUp` (objetos especiales: velocidad, vida y escudo).
-- `scores.py`: lectura y guardado de récords en `scores.txt` (no versionado).
+- `core/game.py`: inicialización, estado compartido, bucle y coordinación.
+- `core/config.py`: constantes del juego (tamaño de ventana, FPS, colores y velocidades).
+- `systems/input_handler.py`: selección de jugadores, entrada de nombre y controles.
+- `systems/entity_spawner.py`: creación temporizada de entidades.
+- `systems/gameplay.py`: actualizaciones, colisiones y puntuación.
+- `ui/game_renderer.py`: dibujo del juego, HUD, selección y fin de partida.
+- `entities/`: clases `Player`, `Enemy`, `Laser`, `Obstacle` y `PowerUp`.
+- `world/background.py`: fondo desplazable.
+- `resources/assets.py`: carga y caché de imágenes y sonidos.
+- `resources/game_assets/`: recursos gráficos y de audio.
+- `data/scores.py`: lectura y guardado de récords.
+- `data/scores.txt`: puntuaciones locales (ignorado por Git).
 
 ## Ejecución
 
@@ -25,7 +32,7 @@ python main.py
 ## Convenciones
 
 - Seguir PEP 8 en el código nuevo.
-- Las constantes configurables van en `config.py`.
+- Las constantes configurables van en `core/config.py`.
 - Cada clase del juego en su propio módulo.
 
 ## Flujo de trabajo: retos

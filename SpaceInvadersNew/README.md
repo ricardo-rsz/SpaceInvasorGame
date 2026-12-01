@@ -99,8 +99,8 @@ The game includes sounds for:
 - After Game Over, the player can enter a name.
 - Press `ENTER` to save the score.
 - The top five scores are shown on the player-selection screen.
-- Scores are stored in `scores.txt`.
-- `scores.txt` is ignored by Git because it contains local player data.
+- Scores are stored in `data/scores.txt`.
+- `data/scores.txt` is ignored by Git because it contains local player data.
 
 ## Requirements and installation
 
@@ -141,18 +141,19 @@ The lasers do not require a firing key because both players fire automatically.
 
 | File | Description |
 |---|---|
-| `main.py` | Application entry point. |
-| `game.py` | Game state, event handling, updates, collisions, rendering, and HUD. |
-| `config.py` | Central game constants and asset names. |
-| `background.py` | Scrolling background helper. |
-| `assets.py` | Image and sound loading with caching. |
-| `player.py` | Player movement, speed, lives, power-up effects, masks, and death animation. |
-| `laser.py` | Upward player lasers and downward enemy lasers. |
-| `obstacle.py` | Rotating meteorites, pixel masks, movement, and fragments. |
-| `enemy.py` | Enemy ships, movement, masks, and firing behavior. |
-| `powerup.py` | Speed, life, and shield power-ups. |
-| `scores.py` | High-score loading, sorting, and saving. |
-| `assets/` | Images, sounds, fonts, and other game resources. |
+| `main.py` | Minimal application entry point. |
+| `core/game.py` | Pygame initialization, shared game state, main loop, and restart coordination. |
+| `core/config.py` | Central game constants and asset names. |
+| `systems/input_handler.py` | Player selection, name entry, pause, and keyboard events. |
+| `systems/entity_spawner.py` | Obstacle, enemy, and power-up creation. |
+| `systems/gameplay.py` | Game updates, collisions, firing, and scoring. |
+| `ui/game_renderer.py` | Player-selection screen, game rendering, HUD, and game-over display. |
+| `entities/` | Player, enemy, laser, obstacle, and power-up classes. |
+| `world/background.py` | Scrolling background helper. |
+| `resources/assets.py` | Image and sound loading with caching. |
+| `resources/game_assets/` | Images, sounds, fonts, and other game resources. |
+| `data/scores.py` | High-score loading, sorting, and saving. |
+| `data/scores.txt` | Locally saved player scores (ignored by Git). |
 
 ## Exercises and implemented challenges
 
@@ -210,4 +211,4 @@ The project also includes:
 | Player destroys a meteorite | +2 |
 | Player destroys an enemy ship | +3 |
 
-The score values are defined by the game logic in `game.py` and can be adjusted there if needed.
+The score values are defined by the game logic in `systems/gameplay.py` and can be adjusted there if needed.
